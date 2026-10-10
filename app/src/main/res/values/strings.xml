@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Cycle Tracker</string>
+
+    <!-- Main screen -->
+    <string name="add_entry">Add entry</string>
+    <string name="summary_title">Your cycle</string>
+    <string name="summary_empty">No cycle data yet. Log the first day of a period to start tracking.</string>
+    <string name="summary_last_period">Last period started %1$s (cycle day %2$d)</string>
+    <plurals name="summary_average">
+        <item quantity="one">Average cycle length: %1$d days (based on %2$d cycle)</item>
+        <item quantity="other">Average cycle length: %1$d days (based on %2$d cycles)</item>
+    </plurals>
+    <string name="empty_list">No entries yet.\nTap Add entry to log today.</string>
+
+    <!-- Entry rows -->
+    <string name="flow_format">Flow: %1$s</string>
+    <string name="pain_format">Pain: %1$d/10</string>
+    <string name="period_start_badge">Period start</string>
+
+    <!-- Create-entry screen -->
+    <string name="add_entry_title">New entry</string>
+    <string name="date_label">Date</string>
+    <string name="flow_label">Flow</string>
+    <string name="flow_none">None</string>
+    <string name="flow_spotting">Spotting</string>
+    <string name="flow_light">Light</string>
+    <string name="flow_medium">Medium</string>
+    <string name="flow_heavy">Heavy</string>
+    <string name="pain_label_format">Cramps / pain: %1$d / 10</string>
+    <string name="period_start_checkbox">First day of my period</string>
+    <string name="notes_hint">Notes (optional)</string>
+    <string name="save_entry">Save entry</string>
+    <string name="entry_saved">Entry saved</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">Delete entry?</string>
+    <string name="delete_message">Remove the entry for %1$s?</string>
+    <string name="delete">Delete</string>
+</resources>
